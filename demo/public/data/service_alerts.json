@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-04-30T20:04:27.619860+00:00",
+  "alert_count": 1,
+  "alerts": [
+    {
+      "id": "000484",
+      "header": "Train delayed",
+      "description": "",
+      "affected_routes": [],
+      "active_periods": [],
+      "effect": "UNKNOWN_EFFECT",
+      "source": "gtfs-rt"
+    }
+  ]
+}
