@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Live data snapshots — regenerated at runtime, not useful in git
+Data/processed/realtime_trains.json
+Data/processed/service_alerts.json
+
+# Superseded data file
+Data/processed/hourly_ridership.json
+
+# Raw source CSV — large and re-downloadable from data.ny.gov
+Data/*.csv
+
+# Environment variables — never commit tokens
+.env
+.env.local
+.env.*.local
+
+# IDE / OS
+.DS_Store
+.claude/
